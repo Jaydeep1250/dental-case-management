@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          900: '#0C2D5A',
+          800: '#0f3a73',
+          700: '#185FA5',
+          600: '#1e73c0',
+        },
+        teal: {
+          400: '#5DCAA5',
+          600: '#1D9E75',
+          700: '#0F6E56',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+};
